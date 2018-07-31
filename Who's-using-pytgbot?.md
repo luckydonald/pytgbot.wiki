@@ -7,8 +7,8 @@ You can also append a link to your github/project page.
 # Bots using pytgbot
 
 ## Group Management
-- [@RulesRulesBot](https://t.me/RulesRulesBot) - Will greet new members with a welcome message, and you can specify a rules text too.
-- [@BanWarnBot](https://t.me/BanWarnBot) - Keeps track how often you warned someone and can kick or ban after a set limit.
+- [@RulesRulesBot](https://t.me/RulesRulesBot) - Will greet new members with a welcome message, and you can specify a `/rules` text too.
+- [@BanWarnBot](https://t.me/BanWarnBot) - Keeps track how often you `/warn`ed someone and can kick or ban after a set limit.
 - [@HeyAdminBot](https://t.me/HeyAdminBot) - Allows you to notify the admins of the group by writing `@admin I need your help` or replying `@admin` to a message.
 ## Entertainment
 - [@moustache_bot](https://t.me/moustache_bot) - Adds moustaches to images it finds in groups.
